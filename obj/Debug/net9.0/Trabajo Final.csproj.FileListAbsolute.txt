@@ -1,0 +1,96 @@
+C:\Users\Jefry\Desktop\Trabajo Final\bin\Debug\net9.0\appsettings.Development.json
+C:\Users\Jefry\Desktop\Trabajo Final\bin\Debug\net9.0\appsettings.json
+C:\Users\Jefry\Desktop\Trabajo Final\bin\Debug\net9.0\Trabajo Final.staticwebassets.runtime.json
+C:\Users\Jefry\Desktop\Trabajo Final\bin\Debug\net9.0\Trabajo Final.staticwebassets.endpoints.json
+C:\Users\Jefry\Desktop\Trabajo Final\bin\Debug\net9.0\Trabajo Final.exe
+C:\Users\Jefry\Desktop\Trabajo Final\bin\Debug\net9.0\Trabajo Final.deps.json
+C:\Users\Jefry\Desktop\Trabajo Final\bin\Debug\net9.0\Trabajo Final.runtimeconfig.json
+C:\Users\Jefry\Desktop\Trabajo Final\bin\Debug\net9.0\Trabajo Final.dll
+C:\Users\Jefry\Desktop\Trabajo Final\bin\Debug\net9.0\Trabajo Final.pdb
+C:\Users\Jefry\Desktop\Trabajo Final\obj\Debug\net9.0\rpswa.dswa.cache.json
+C:\Users\Jefry\Desktop\Trabajo Final\obj\Debug\net9.0\Trabajo Final.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Jefry\Desktop\Trabajo Final\obj\Debug\net9.0\Trabajo Final.AssemblyInfoInputs.cache
+C:\Users\Jefry\Desktop\Trabajo Final\obj\Debug\net9.0\Trabajo Final.AssemblyInfo.cs
+C:\Users\Jefry\Desktop\Trabajo Final\obj\Debug\net9.0\Trabajo Final.csproj.CoreCompileInputs.cache
+C:\Users\Jefry\Desktop\Trabajo Final\obj\Debug\net9.0\Trabajo Final.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Jefry\Desktop\Trabajo Final\obj\Debug\net9.0\Trabajo Final.RazorAssemblyInfo.cache
+C:\Users\Jefry\Desktop\Trabajo Final\obj\Debug\net9.0\Trabajo Final.RazorAssemblyInfo.cs
+C:\Users\Jefry\Desktop\Trabajo Final\obj\Debug\net9.0\rjimswa.dswa.cache.json
+C:\Users\Jefry\Desktop\Trabajo Final\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+C:\Users\Jefry\Desktop\Trabajo Final\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+C:\Users\Jefry\Desktop\Trabajo Final\obj\Debug\net9.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\Jefry\Desktop\Trabajo Final\obj\Debug\net9.0\scopedcss\bundle\Trabajo Final.styles.css
+C:\Users\Jefry\Desktop\Trabajo Final\obj\Debug\net9.0\scopedcss\projectbundle\Trabajo Final.bundle.scp.css
+C:\Users\Jefry\Desktop\Trabajo Final\obj\Debug\net9.0\compressed\yxpgbso0wj-b9sayid5wm.gz
+C:\Users\Jefry\Desktop\Trabajo Final\obj\Debug\net9.0\compressed\6spqwul7g0-61n19gt1b8.gz
+C:\Users\Jefry\Desktop\Trabajo Final\obj\Debug\net9.0\compressed\iggql3z76i-xtxxf3hu2r.gz
+C:\Users\Jefry\Desktop\Trabajo Final\obj\Debug\net9.0\compressed\4oyyzcr3tg-bqjiyaj88i.gz
+C:\Users\Jefry\Desktop\Trabajo Final\obj\Debug\net9.0\compressed\kqglfhmga9-c2jlpeoesf.gz
+C:\Users\Jefry\Desktop\Trabajo Final\obj\Debug\net9.0\compressed\hgze02exsl-erw9l3u2r3.gz
+C:\Users\Jefry\Desktop\Trabajo Final\obj\Debug\net9.0\compressed\s4zsrsd7el-aexeepp0ev.gz
+C:\Users\Jefry\Desktop\Trabajo Final\obj\Debug\net9.0\compressed\d24g2h63ts-d7shbmvgxk.gz
+C:\Users\Jefry\Desktop\Trabajo Final\obj\Debug\net9.0\compressed\xivsa4zaqf-ausgxo2sd3.gz
+C:\Users\Jefry\Desktop\Trabajo Final\obj\Debug\net9.0\compressed\8x0t1mjai1-k8d9w2qqmf.gz
+C:\Users\Jefry\Desktop\Trabajo Final\obj\Debug\net9.0\compressed\qjpaduda4r-cosvhxvwiu.gz
+C:\Users\Jefry\Desktop\Trabajo Final\obj\Debug\net9.0\compressed\5nhyc9rxyp-ub07r2b239.gz
+C:\Users\Jefry\Desktop\Trabajo Final\obj\Debug\net9.0\compressed\yj0uh8mdz8-fvhpjtyr6v.gz
+C:\Users\Jefry\Desktop\Trabajo Final\obj\Debug\net9.0\compressed\wdytaqqx3o-b7pk76d08c.gz
+C:\Users\Jefry\Desktop\Trabajo Final\obj\Debug\net9.0\compressed\3ctrok5vc9-fsbi9cje9m.gz
+C:\Users\Jefry\Desktop\Trabajo Final\obj\Debug\net9.0\compressed\gk9msh8ozc-rzd6atqjts.gz
+C:\Users\Jefry\Desktop\Trabajo Final\obj\Debug\net9.0\compressed\8xnmb6smff-ee0r1s7dh0.gz
+C:\Users\Jefry\Desktop\Trabajo Final\obj\Debug\net9.0\compressed\ywwhggez44-dxx9fxp4il.gz
+C:\Users\Jefry\Desktop\Trabajo Final\obj\Debug\net9.0\compressed\wlxi8h02bk-jd9uben2k1.gz
+C:\Users\Jefry\Desktop\Trabajo Final\obj\Debug\net9.0\compressed\svbaza5yn3-khv3u5hwcm.gz
+C:\Users\Jefry\Desktop\Trabajo Final\obj\Debug\net9.0\compressed\qvzzuppior-r4e9w2rdcm.gz
+C:\Users\Jefry\Desktop\Trabajo Final\obj\Debug\net9.0\compressed\5a2ij5r80i-lcd1t2u6c8.gz
+C:\Users\Jefry\Desktop\Trabajo Final\obj\Debug\net9.0\compressed\1fo4wu3bb0-c2oey78nd0.gz
+C:\Users\Jefry\Desktop\Trabajo Final\obj\Debug\net9.0\compressed\rl2b2ptbma-tdbxkamptv.gz
+C:\Users\Jefry\Desktop\Trabajo Final\obj\Debug\net9.0\compressed\z8ak5795y5-j5mq2jizvt.gz
+C:\Users\Jefry\Desktop\Trabajo Final\obj\Debug\net9.0\compressed\yf8pitnozb-06098lyss8.gz
+C:\Users\Jefry\Desktop\Trabajo Final\obj\Debug\net9.0\compressed\vw9u72si3x-nvvlpmu67g.gz
+C:\Users\Jefry\Desktop\Trabajo Final\obj\Debug\net9.0\compressed\ebm61stg69-s35ty4nyc5.gz
+C:\Users\Jefry\Desktop\Trabajo Final\obj\Debug\net9.0\compressed\toutgrjdne-pj5nd1wqec.gz
+C:\Users\Jefry\Desktop\Trabajo Final\obj\Debug\net9.0\compressed\5fcs4f0bie-46ein0sx1k.gz
+C:\Users\Jefry\Desktop\Trabajo Final\obj\Debug\net9.0\compressed\bwww3yx6z1-v0zj4ognzu.gz
+C:\Users\Jefry\Desktop\Trabajo Final\obj\Debug\net9.0\compressed\rdv0zaucpq-37tfw0ft22.gz
+C:\Users\Jefry\Desktop\Trabajo Final\obj\Debug\net9.0\compressed\j4bd4bzsxw-hrwsygsryq.gz
+C:\Users\Jefry\Desktop\Trabajo Final\obj\Debug\net9.0\compressed\pesx7ewnh4-pk9g2wxc8p.gz
+C:\Users\Jefry\Desktop\Trabajo Final\obj\Debug\net9.0\compressed\hdlwjs4z7w-ft3s53vfgj.gz
+C:\Users\Jefry\Desktop\Trabajo Final\obj\Debug\net9.0\compressed\vgmuvicik6-6cfz1n2cew.gz
+C:\Users\Jefry\Desktop\Trabajo Final\obj\Debug\net9.0\compressed\o3kznxfk2t-6pdc2jztkx.gz
+C:\Users\Jefry\Desktop\Trabajo Final\obj\Debug\net9.0\compressed\fa9k7qslea-493y06b0oq.gz
+C:\Users\Jefry\Desktop\Trabajo Final\obj\Debug\net9.0\compressed\7jdcqbixxr-iovd86k7lj.gz
+C:\Users\Jefry\Desktop\Trabajo Final\obj\Debug\net9.0\compressed\o9jrgugp2o-vr1egmr9el.gz
+C:\Users\Jefry\Desktop\Trabajo Final\obj\Debug\net9.0\compressed\2hfhs1s0jr-kbrnm935zg.gz
+C:\Users\Jefry\Desktop\Trabajo Final\obj\Debug\net9.0\compressed\exa7ue1kpv-jj8uyg4cgr.gz
+C:\Users\Jefry\Desktop\Trabajo Final\obj\Debug\net9.0\compressed\1m7n9vtacj-y7v9cxd14o.gz
+C:\Users\Jefry\Desktop\Trabajo Final\obj\Debug\net9.0\compressed\r84vl8fy2o-notf2xhcfb.gz
+C:\Users\Jefry\Desktop\Trabajo Final\obj\Debug\net9.0\compressed\f8ze8s74sj-h1s4sie4z3.gz
+C:\Users\Jefry\Desktop\Trabajo Final\obj\Debug\net9.0\compressed\vd9vm0ox7e-63fj8s7r0e.gz
+C:\Users\Jefry\Desktop\Trabajo Final\obj\Debug\net9.0\compressed\spo6v07oum-0j3bgjxly4.gz
+C:\Users\Jefry\Desktop\Trabajo Final\obj\Debug\net9.0\compressed\s9g6wyie5d-47otxtyo56.gz
+C:\Users\Jefry\Desktop\Trabajo Final\obj\Debug\net9.0\compressed\xa5dz8zo0r-4v8eqarkd7.gz
+C:\Users\Jefry\Desktop\Trabajo Final\obj\Debug\net9.0\compressed\6zhaz9j8m5-356vix0kms.gz
+C:\Users\Jefry\Desktop\Trabajo Final\obj\Debug\net9.0\compressed\hsufvra1aj-83jwlth58m.gz
+C:\Users\Jefry\Desktop\Trabajo Final\obj\Debug\net9.0\compressed\nqfc5urhj3-mrlpezrjn3.gz
+C:\Users\Jefry\Desktop\Trabajo Final\obj\Debug\net9.0\compressed\f5t1j54x2d-lzl9nlhx6b.gz
+C:\Users\Jefry\Desktop\Trabajo Final\obj\Debug\net9.0\compressed\uzk0mvr33i-ag7o75518u.gz
+C:\Users\Jefry\Desktop\Trabajo Final\obj\Debug\net9.0\compressed\6882ym2fqd-x0q3zqp4vz.gz
+C:\Users\Jefry\Desktop\Trabajo Final\obj\Debug\net9.0\compressed\12tf6mzkv6-0i3buxo5is.gz
+C:\Users\Jefry\Desktop\Trabajo Final\obj\Debug\net9.0\compressed\3731rw2mzu-o1o13a6vjx.gz
+C:\Users\Jefry\Desktop\Trabajo Final\obj\Debug\net9.0\compressed\hdl9qj8tji-ttgo8qnofa.gz
+C:\Users\Jefry\Desktop\Trabajo Final\obj\Debug\net9.0\compressed\xof0ce298t-2z0ns9nrw6.gz
+C:\Users\Jefry\Desktop\Trabajo Final\obj\Debug\net9.0\compressed\696af0y2s8-muycvpuwrr.gz
+C:\Users\Jefry\Desktop\Trabajo Final\obj\Debug\net9.0\compressed\13tgfnopt5-87fc7y1x7t.gz
+C:\Users\Jefry\Desktop\Trabajo Final\obj\Debug\net9.0\compressed\w3xsznwovc-mlv21k5csn.gz
+C:\Users\Jefry\Desktop\Trabajo Final\obj\Debug\net9.0\compressed\m8akdh4flz-acep6idf4e.gz
+C:\Users\Jefry\Desktop\Trabajo Final\obj\Debug\net9.0\compressed\fap4565koq-acep6idf4e.gz
+C:\Users\Jefry\Desktop\Trabajo Final\obj\Debug\net9.0\staticwebassets.build.json
+C:\Users\Jefry\Desktop\Trabajo Final\obj\Debug\net9.0\staticwebassets.build.json.cache
+C:\Users\Jefry\Desktop\Trabajo Final\obj\Debug\net9.0\staticwebassets.development.json
+C:\Users\Jefry\Desktop\Trabajo Final\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+C:\Users\Jefry\Desktop\Trabajo Final\obj\Debug\net9.0\Trabajo Final.dll
+C:\Users\Jefry\Desktop\Trabajo Final\obj\Debug\net9.0\refint\Trabajo Final.dll
+C:\Users\Jefry\Desktop\Trabajo Final\obj\Debug\net9.0\Trabajo Final.pdb
+C:\Users\Jefry\Desktop\Trabajo Final\obj\Debug\net9.0\Trabajo Final.genruntimeconfig.cache
+C:\Users\Jefry\Desktop\Trabajo Final\obj\Debug\net9.0\ref\Trabajo Final.dll
